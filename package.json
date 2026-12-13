@@ -1,0 +1,24 @@
+{
+  "name": "school-scheduler",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Multi-tenant SaaS for automatic school timetable generation",
+  "scripts": {
+    "setup": "npm install && npm install --prefix apps/web",
+    "dev": "npm run dev --prefix apps/web",
+    "build": "npm run build --prefix apps/web",
+    "lint": "npm run lint --prefix apps/web",
+    "supabase": "supabase",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:status": "supabase status",
+    "db:reset": "supabase db reset",
+    "db:new-migration": "supabase migration new",
+    "db:types": "supabase gen types typescript --local > apps/web/src/lib/database.types.ts",
+    "functions:serve": "supabase functions serve",
+    "functions:new": "supabase functions new"
+  },
+  "devDependencies": {
+    "supabase": "^3.6.0"
+  }
+}

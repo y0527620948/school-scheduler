@@ -1,0 +1,3 @@
+-- Local development seed data.
+-- Runs automatically after migrations on `npm run db:reset`.
+-- Never put real customer data here.
